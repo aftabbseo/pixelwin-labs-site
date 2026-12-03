@@ -93,7 +93,28 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 footer a { color: var(--mut); margin-left: 18px; }
 footer a:first-child { margin-left: 0; }
 
+/* app pages and the "Our apps" cards */
+.appicon { width: 96px; height: 96px; border-radius: 22px; margin: 0 0 16px; box-shadow: 0 0 26px #ff3d9a44; }
+.app-hero h1 { font-size: 46px; }
+.phone { justify-self: center; max-width: 300px; }
+.phone img { border-radius: 26px; border: 1.5px solid #22e6ff66; box-shadow: 0 0 30px #22e6ff33; }
+.shots.wide { grid-auto-flow: column; grid-auto-columns: 200px; grid-template-columns: none; overflow-x: auto; padding-bottom: 10px; }
+.why.four { grid-template-columns: repeat(4, 1fr); }
+.center { text-align: center; }
+.center .tag { max-width: 34em; margin: 0 auto 18px; }
+.apps { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.app { display: flex; gap: 18px; align-items: flex-start; background: var(--card); border: 1.5px solid #ff3d9a55; border-radius: 18px; padding: 18px; }
+.app > img { width: 84px; height: 84px; border-radius: 20px; flex: none; }
+.app h3 { margin: 0 0 4px; font-size: 20px; }
+.app p { margin: 0 0 12px; color: var(--mut); font-size: 15px; line-height: 1.5; }
+.app .links { display: flex; gap: 10px; flex-wrap: wrap; }
+.app .cta { padding: 9px 16px; font-size: 15px; border-radius: 12px; }
+.app .more { padding: 9px 4px; font-weight: 700; text-decoration: none; }
+
 @media (max-width: 900px) {
+  .why.four { grid-template-columns: repeat(2, 1fr); }
+  .apps { grid-template-columns: 1fr; }
+  .app-hero h1 { font-size: 36px; }
   .hero { grid-template-columns: 1fr; padding: 24px 0 36px; gap: 28px; }
   .hero h1 { font-size: 40px; }
   .games { grid-template-columns: repeat(2, 1fr); }
